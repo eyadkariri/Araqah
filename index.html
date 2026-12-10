@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>عراقة — موسوعة تاريخ المملكة العربية السعودية</title>
+<meta name="claude:search" content="موقع عربي تفاعلي بعنوان عراقة يروي تاريخ المملكة العربية السعودية من الدولة السعودية الأولى حتى رؤية 2030، مع خط زمني للدول الثلاث ونشأة الوزارات ومجلس الوزراء وملوك المملكة. بتصميم سعودي أخضر وذهبي بزخارف نجدية، يشبه الموسوعات التاريخية والمواقع الوطنية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--g:#006c35;--g2:#0a8a47;--gold:#c9a24b;--bg:#faf6ec;--card:#fff;--tx:#1d2a22;--mut:#5d6b62;--line:#e6dcc2;--hero:#00502a}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--g:#2fa866;--g2:#3cc079;--gold:#d9b560;--bg:#0f1713;--card:#17231c;--tx:#eef2ec;--mut:#a3b3a8;--line:#2a3b31;--hero:#06301b}}
+:root[data-theme="dark"]{--g:#2fa866;--g2:#3cc079;--gold:#d9b560;--bg:#0f1713;--card:#17231c;--tx:#eef2ec;--mut:#a3b3a8;--line:#2a3b31;--hero:#06301b}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:'Tajawal',system-ui,sans-serif;line-height:1.9;font-size:17px}
+h1,h2,h3{font-family:'Amiri','Tajawal',serif;margin:0}
+.pat{height:14px;background:linear-gradient(135deg,var(--gold) 25%,transparent 25%) -7px 0,linear-gradient(225deg,var(--gold) 25%,transparent 25%) -7px 0,linear-gradient(315deg,var(--gold) 25%,transparent 25%),linear-gradient(45deg,var(--gold) 25%,transparent 25%);background-size:14px 14px;background-color:var(--hero)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--hero);display:flex;gap:4px;overflow-x:auto;padding:8px 12px;justify-content:center}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hero);z-index:10}
+nav a{color:#f5ecd0;text-decoration:none;padding:4px 14px;border-radius:20px;white-space:nowrap;font-weight:500;font-size:15px}
+nav a:hover{background:rgba(255,255,255,.14)}
+header{background:radial-gradient(circle at 50% 0,#0a8a47 0,var(--hero) 70%);color:#fff;text-align:center;padding:64px 20px 72px}
+.emb{font-size:64px;line-height:1}
+header h1{font-size:clamp(48px,11vw,88px);color:#f0d68a;margin:8px 0}
+header p{max-width:640px;margin:0 auto 24px;font-size:19px;color:#e9f3ea}
+.btn{display:inline-block;background:var(--gold);color:#1d2a22;padding:10px 28px;border-radius:30px;font-weight:700;text-decoration:none}
+section{max-width:1000px;margin:0 auto;padding:56px 20px}
+h2{font-size:38px;color:var(--g);text-align:center}
+h2::after{content:"";display:block;width:90px;height:4px;margin:10px auto 28px;background:var(--gold);border-radius:4px}
+.lead{text-align:center;color:var(--mut);max-width:720px;margin:-10px auto 28px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.stat,.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.stat{text-align:center}.stat b{display:block;font-size:30px;color:var(--g);font-family:Amiri,serif}.stat span{color:var(--mut);font-size:15px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:20px}
+.tab{border:2px solid var(--g);background:transparent;color:var(--g);font:inherit;font-weight:700;padding:6px 20px;border-radius:30px;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--g);color:#fff}
+.panel{display:none}.panel.on{display:block}
+.panel .card h3{color:var(--g);font-size:26px}
+.tl{position:relative;margin:20px 0;padding-inline-start:28px;border-inline-start:3px solid var(--gold)}
+.tl div{position:relative;margin-bottom:18px}
+.tl div::before{content:"";position:absolute;inset-inline-start:-38px;top:9px;width:14px;height:14px;border-radius:50%;background:var(--g);border:3px solid var(--bg)}
+.tl b{color:var(--gold);font-family:Amiri,serif;font-size:21px;display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.card.min{border-top:4px solid var(--g)}
+.card.min b{font-family:Amiri,serif;font-size:30px;color:var(--gold)}
+.card.min h3{font-size:21px;color:var(--g)}
+.card.min p,.card p{margin:4px 0 0;color:var(--mut);font-size:15.5px}
+.band{background:var(--hero);color:#f5ecd0;border-radius:20px;padding:28px;text-align:center}
+.band h3{color:#f0d68a;font-size:30px}
+.pills{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.pill{background:rgba(255,255,255,.1);border-radius:12px;padding:12px}
+.kings{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.kings .card{text-align:center}.kings .card b{display:block;font-family:Amiri,serif;font-size:22px;color:var(--g)}
+.kings .card span{color:var(--gold);font-weight:700}
+footer{text-align:center;background:var(--hero);color:#cfe3d3;padding:28px 20px;font-size:15px}
+footer b{color:#f0d68a}
+@media(max-width:560px){h2{font-size:30px}section{padding:40px 16px}}
+</style>
+</head>
+<body>
+<div class="pat"></div>
+<nav>
+<a href="#top">الرئيسية</a><a href="#states">الدول الثلاث</a><a href="#unify">التوحيد</a><a href="#ministries">الوزارات</a><a href="#kings">الملوك</a><a href="#vision">الرؤية</a>
+</nav>
+<header id="top">
+<div class="emb">🌴⚔️</div>
+<h1>عراقة</h1>
+<p>رحلة في تاريخ المملكة العربية السعودية، من الدرعية إلى رؤية 2030، وكيف تشكّلت الدولة ومؤسساتها ووزاراتها.</p>
+<a class="btn" href="#states">ابدأ الرحلة</a>
+</header>
+<div class="pat"></div>
+
+<section>
+<div class="stats">
+<div class="stat"><b>1727م</b><span>تأسيس الدولة السعودية الأولى</span></div>
+<div class="stat"><b>1932م</b><span>إعلان المملكة العربية السعودية</span></div>
+<div class="stat"><b>3</b><span>مراحل للدولة السعودية</span></div>
+<div class="stat"><b>2016م</b><span>إطلاق رؤية 2030</span></div>
+</div>
+</section>
+
+<section id="states">
+<h2>الدول السعودية الثلاث</h2>
+<p class="lead">ثلاث مراحل متصلة يجمعها هدف واحد: الوحدة والأمن والاستقرار.</p>
+<div class="tabs" role="tablist">
+<button class="tab" role="tab" aria-selected="true" data-p="p1">الدولة الأولى</button>
+<button class="tab" role="tab" aria-selected="false" data-p="p2">الدولة الثانية</button>
+<button class="tab" role="tab" aria-selected="false" data-p="p3">الدولة الثالثة</button>
+</div>
+<div class="panel on" id="p1"><div class="card"><h3>الدولة السعودية الأولى (1727م – 1818م)</h3>
+<div class="tl">
+<div><b>1727م / 1139هـ</b>تولّى الإمام محمد بن سعود الحكم في الدرعية، وهو التاريخ الذي يُحتفى به في يوم التأسيس.</div>
+<div><b>1744م</b>اتفاق الدرعية بين الإمام محمد بن سعود والشيخ محمد بن عبدالوهاب، وانتشار الاستقرار والوحدة في نجد.</div>
+<div><b>أوائل القرن التاسع عشر</b>اتسعت الدولة لتشمل معظم نجد والحجاز والأحساء وأجزاء من الجنوب.</div>
+<div><b>1818م</b>انتهت الدولة بعد حملة إبراهيم باشا وسقوط الدرعية.</div>
+</div></div></div>
+<div class="panel" id="p2"><div class="card"><h3>الدولة السعودية الثانية (1824م – 1891م)</h3>
+<div class="tl">
+<div><b>1824م</b>أعاد الإمام تركي بن عبدالله بناء الدولة واتخذ الرياض عاصمة لها.</div>
+<div><b>عهد الإمام فيصل بن تركي</b>تعزز الاستقرار وامتد نفوذ الدولة على نجد والأحساء وأجزاء واسعة من الجزيرة.</div>
+<div><b>1891م</b>انتهت الدولة بعد خلافات داخلية وصراعات على الحكم، وانتقل الإمام عبدالرحمن بن فيصل وأسرته إلى الكويت.</div>
+</div></div></div>
+<div class="panel" id="p3"><div class="card"><h3>الدولة السعودية الثالثة (1902م – اليوم)</h3>
+<div class="tl">
+<div><b>1902م / 1319هـ</b>استرداد الملك عبدالعزيز الرياض وبداية مرحلة التوحيد.</div>
+<div><b>1913م</b>ضم الأحساء، وتوسّع الحكم في شرق الجزيرة.</div>
+<div><b>1921م – 1925م</b>إعلان سلطنة نجد، ثم ضم الحجاز.</div>
+<div><b>1932م</b>إعلان توحيد البلاد باسم المملكة العربية السعودية.</div>
+</div></div></div>
+</section>
+
+<section id="unify">
+<h2>مرحلة التوحيد وبناء الدولة</h2>
+<div class="grid">
+<div class="card"><h3>استرداد الرياض</h3><p>في شوال 1319هـ استعاد الملك عبدالعزيز الرياض بقوة صغيرة، وكانت نقطة انطلاق التوحيد.</p></div>
+<div class="card"><h3>الهجر والاستقرار</h3><p>أسهم توطين البادية في الهجر في تعزيز الأمن وربط القبائل بمشروع الدولة.</p></div>
+<div class="card"><h3>اليوم الوطني</h3><p>يوافق 23 سبتمبر، ذكرى مرسوم توحيد البلاد باسم المملكة العربية السعودية عام 1932م.</p></div>
+<div class="card"><h3>اكتشاف النفط</h3><p>في عام 1938م نجح اكتشاف النفط بكميات تجارية في بئر الدمام رقم 7، فبدأ تحول اقتصادي كبير.</p></div>
+</div>
+</section>
+
+<section id="ministries">
+<h2>كيف نشأت الوزارات؟</h2>
+<p class="lead">بدأت الإدارة في عهد الملك عبدالعزيز بدواوين ومديريات، ثم تحولت تدريجياً إلى وزارات حديثة مع اتساع الدولة.</p>
+<div class="band" style="margin-bottom:20px">
+<h3>مجلس الوزراء</h3>
+<p>صدر نظام مجلس الوزراء عام 1953م في بداية عهد الملك سعود، لينظّم السلطة التنفيذية ويجعل الوزارات تحت مظلة واحدة، وتم تحديثه لاحقاً بنظام جديد عام 1993م.</p>
+</div>
+<div class="grid">
+<div class="card min"><b>1930م</b><h3>الخارجية</h3><p>بدأت كمديرية للشؤون الخارجية في الحجاز، وكان الأمير فيصل بن عبدالعزيز أول من تولى مسؤوليتها.</p></div>
+<div class="card min"><b>1932م</b><h3>المالية</h3><p>تأسست لتنظيم الإيرادات والنفقات، وهي من أقدم الأجهزة الإدارية في الدولة.</p></div>
+<div class="card min"><b>1944م</b><h3>الدفاع</h3><p>أُنشئت وزارة الدفاع، وتولى الأمير منصور بن عبدالعزيز أول مسؤولية لها.</p></div>
+<div class="card min"><b>1951م</b><h3>الداخلية</h3><p>تنظيم الأمن والإمارات والشؤون الإدارية الداخلية للمملكة.</p></div>
+<div class="card min"><b>1951م</b><h3>الصحة</h3><p>بدأت خدمات الصحة الحديثة بالتنظيم المؤسسي وإنشاء المستشفيات والمراكز الصحية.</p></div>
+<div class="card min"><b>1953م</b><h3>المعارف (التعليم)</h3><p>أُنشئت وزارة المعارف، وكان الأمير فهد بن عبدالعزيز أول وزير لها.</p></div>
+<div class="card min"><b>1953م</b><h3>الزراعة والمواصلات</h3><p>ظهرت مع مجلس الوزراء لتطوير الخدمات الأساسية والبنية التحتية.</p></div>
+<div class="card min"><b>1954م</b><h3>التجارة</h3><p>تنظيم التجارة والأسواق ودعم الاقتصاد الوطني.</p></div>
+<div class="card min"><b>1960م</b><h3>البترول</h3><p>مع تنامي أهمية النفط جاءت وزارة مختصة، وكان عبدالله الطريقي أول وزير للبترول والثروة المعدنية.</p></div>
+<div class="card min"><b>1970م</b><h3>العدل</h3><p>تنظيم القضاء والمحاكم والإجراءات العدلية.</p></div>
+<div class="card min"><b>1975م</b><h3>التخطيط والأشغال والبلديات</h3><p>مع الخطط الخمسية وتوسع المدن ظهرت وزارات للتخطيط والشؤون البلدية والأشغال العامة والإسكان.</p></div>
+<div class="card min"><b>اليوم</b><h3>إعادة الهيكلة</h3><p>تم دمج وتحديث عدد من الوزارات لرفع الكفاءة، مثل التعليم والاستثمار والسياحة والرياضة والثقافة.</p></div>
+</div>
+<p class="lead" style="margin-top:20px;font-size:14px">ملاحظة: بعض سنوات التأسيس تختلف مصادرها بحسب اعتماد البداية الإدارية أو الصدور الرسمي، ويُنصح بالرجوع للمصادر الرسمية للتفاصيل الدقيقة.</p>
+</section>
+
+<section>
+<h2>ركائز النظام والحكم</h2>
+<div class="grid">
+<div class="card"><h3>مجلس الشورى</h3><p>بدأ مفهوم الشورى النظامي مبكراً في الحجاز عام 1927م، وتشكّل مجلس الشورى بصورته الحالية بعد النظام الأساسي للحكم عام 1992م.</p></div>
+<div class="card"><h3>النظام الأساسي للحكم</h3><p>صدر عام 1992م في عهد الملك فهد، وحدد أسس الحكم وحقوق الدولة والمواطنين، ودستورها القرآن الكريم والسنة النبوية.</p></div>
+<div class="card"><h3>نظام المناطق</h3><p>نظّم الإدارة المحلية، وجعل المملكة مقسمة إلى 13 منطقة إدارية يرأس كل منها أمير.</p></div>
+<div class="card"><h3>العلم والشعار</h3><p>العلم أخضر يحمل الشهادتين وسيفاً، والشعار نخلة وسيفان متقاطعان يعبّران عن العدل والنماء والقوة.</p></div>
+</div>
+</section>
+
+<section id="kings">
+<h2>ملوك المملكة</h2>
+<div class="kings">
+<div class="card"><span>1932 – 1953</span><b>الملك عبدالعزيز</b></div>
+<div class="card"><span>1953 – 1964</span><b>الملك سعود</b></div>
+<div class="card"><span>1964 – 1975</span><b>الملك فيصل</b></div>
+<div class="card"><span>1975 – 1982</span><b>الملك خالد</b></div>
+<div class="card"><span>1982 – 2005</span><b>الملك فهد</b></div>
+<div class="card"><span>2005 – 2015</span><b>الملك عبدالله</b></div>
+<div class="card"><span>2015 – اليوم</span><b>الملك سلمان</b></div>
+</div>
+</section>
+
+<section id="vision">
+<h2>رؤية السعودية 2030</h2>
+<div class="band">
+<h3>مجتمع حيوي · اقتصاد مزدهر · وطن طموح</h3>
+<p>أُطلقت الرؤية عام 2016م لتنويع الاقتصاد وتقليل الاعتماد على النفط وتمكين الإنسان.</p>
+<div class="pills">
+<div class="pill">🏗️ مشاريع كبرى كنيوم والقدية</div>
+<div class="pill">🎭 الثقافة والترفيه والسياحة</div>
+<div class="pill">💻 التحول الرقمي والابتكار</div>
+<div class="pill">👩‍🎓 تمكين الشباب والمرأة</div>
+</div>
+</div>
+</section>
+
+<div class="pat"></div>
+<footer>
+<b>عراقة</b> — موقع تعريفي بتاريخ المملكة العربية السعودية<br>
+دام عزك يا وطن 💚
+</footer>
+
+<script>
+document.querySelectorAll('.tab').forEach(function(t){
+t.addEventListener('click',function(){
+document.querySelectorAll('.tab').forEach(function(x){x.setAttribute('aria-selected','false')});
+document.querySelectorAll('.panel').forEach(function(x){x.classList.remove('on')});
+t.setAttribute('aria-selected','true');
+document.getElementById(t.dataset.p).classList.add('on');
+});
+});
+</script>
+</body>
+</html>
